@@ -3,6 +3,9 @@ Machine learning and deep learning framework for Bitcoin price prediction using 
 
 # Bitcoin Price Prediction Using Machine Learning and Back-testing
 
+## Video Link
+ https://drive.google.com/file/d/1dnAYREDuotj-JPFONPXhl1jcp-FZswX3/view?usp=sharing
+
 ## Overview
 
 This repository contains the implementation developed for the MSc dissertation project titled:
