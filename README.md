@@ -116,21 +116,6 @@ Model performance was evaluated using:
 
 ---
 
-## Repository Structure
-
-```
-.
-├── Dataset/
-├── Models/
-├── Results/
-├── Figures/
-├── Bitcoin_Price_Prediction.ipynb
-├── requirements.txt
-└── README.md
-```
-
----
-
 ## Key Findings
 
 - Random Forest achieved the highest prediction accuracy.
