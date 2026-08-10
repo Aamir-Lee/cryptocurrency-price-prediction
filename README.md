@@ -139,6 +139,6 @@ Model performance was evaluated using:
 
 MSc Dissertation Project
 
-Advanced Computer Science
+Computing
 
 2026
